@@ -1,4 +1,4 @@
-Subject: Hope you can come!
+Subject: Hope you can come dawg!
 {% load actionkit_tags %}
 {% with action.event as event %}
 Hi,
